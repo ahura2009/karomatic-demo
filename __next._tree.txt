@@ -1,0 +1,5 @@
+:HL["/karomatic-demo/_next/static/chunks/3mh_zkmr0-iz2.css","style"]
+:HC["/",""]
+:HL["/karomatic-demo/_next/static/chunks/1khj95e9e5_su.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"dSJ1M4Iq1hF8pj0J9r2da","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
