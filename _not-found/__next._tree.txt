@@ -1,4 +1,4 @@
 :HL["/karomatic-demo/_next/static/chunks/38s5dn2xz-zuv.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"E_NtbjEy2Q-3aSmUuRXc_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"dLX-8J8CLPWnQ6_Qap047","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
