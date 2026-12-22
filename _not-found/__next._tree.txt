@@ -1,4 +1,4 @@
-:HL["/karomatic-demo/_next/static/chunks/3sp21jkk9r59p.css","style"]
+:HL["/karomatic-demo/_next/static/chunks/3a8-t6on6z5qj.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"sO2hgE3XEKx4UFS4XVVMd","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"8mlLCr0UVxThbZ0aijTWS","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
