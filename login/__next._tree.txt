@@ -1,5 +1,5 @@
-:HL["/karomatic-demo/_next/static/css/515f32d8e3bf84ee.css","style"]
+:HL["/karomatic-demo/_next/static/css/a11be658af61bd9f.css","style"]
 :HL["/karomatic-demo/_next/static/css/4778ff3374b77e18.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"login","h":96,"c":"$Q2"}]]
-0:{"b":"Vgy5goGbqejy3EjY5zCrE","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ppG4Z4FDMDd3pSGWdbro5","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
