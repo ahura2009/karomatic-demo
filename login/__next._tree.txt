@@ -2,4 +2,4 @@
 :HL["/karomatic-demo/_next/static/css/4778ff3374b77e18.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"login","h":96,"c":"$Q2"}]]
-0:{"b":"-TKm8bH5HMS6nDG0F-u3e","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ikONbJ3MVz1sprQRBQcJQ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
