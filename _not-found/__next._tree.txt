@@ -1,4 +1,4 @@
 :HL["/karomatic-demo/_next/static/css/a11be658af61bd9f.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"ppG4Z4FDMDd3pSGWdbro5","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"-TKm8bH5HMS6nDG0F-u3e","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
